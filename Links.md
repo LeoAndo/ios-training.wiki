@@ -9,3 +9,4 @@
 # [MakeAppIcon](https://makeappicon.com/)
 1枚の大きな画像から、iPhoneやiPad用のアイコンを自動生成してくれるMakeAppIconというサービスがある<br>
 元になる画像の解像度は、`1536px x 1536px`が望ましいサイズ。<br>
+作成されたアプリアイコンは、数分後にメールで送られてくる<br>
