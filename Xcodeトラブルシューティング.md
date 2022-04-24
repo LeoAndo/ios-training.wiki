@@ -16,3 +16,6 @@ Xcode 13.2.1
 
 <img width="1050" alt="スクリーンショット 2022-04-24 13 03 09" src="https://user-images.githubusercontent.com/16476224/164956096-29a458d4-1bb8-41d8-8edf-27ebb6a1c531.png">
 
+Xcode 13.3を使用するには、macOS 12以降のバージョンである必要がある。必要に応じてmacOSのアップデートを行う。<br>
+<img width="448" alt="スクリーンショット 2022-04-24 13 40 00" src="https://user-images.githubusercontent.com/16476224/164956934-cbcc90c1-06d7-4850-9b8a-318160d93c16.png">
+
