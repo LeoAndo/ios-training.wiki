@@ -9,7 +9,7 @@ iOS 15.4
 Xcode 13.2.1
 ```
 
-## 対処方法:  使っているXcodeのバージョンがi PhoneのOSバージョンに対応しているか確認し、対応してなければXcodeをバージョンアップする
+## A1: 使っているXcodeのバージョンがi PhoneのOSバージョンに対応しているか確認し、対応してなければXcodeをバージョンアップする
 
 [サポートページ](https://developer.apple.com/jp/support/xcode/)にアクセスして、Xcodeの対応状況を確認します。<br>
 今回の例だと、Xcode 13.3にアップデートする必要があります。<br>
