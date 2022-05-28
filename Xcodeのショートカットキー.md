@@ -11,6 +11,9 @@
 
 # UIKit
 
+## UI部品の複製
 <img width="843" alt="スクリーンショット 2022-05-28 21 55 24" src="https://user-images.githubusercontent.com/16476224/170826452-e8fd66ed-e733-4bc0-b419-49c7b8f9fef4.png">
+
+## 2画面分割
 <img width="1003" alt="スクリーンショット 2022-05-28 21 55 34" src="https://user-images.githubusercontent.com/16476224/170826464-460c39a4-bffe-4c8f-b457-4276a66b2937.png">
 
